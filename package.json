@@ -46,7 +46,8 @@
     "swr": "^2.5.1"
   },
   "overrides": {
-    "typescript": "^7.0.2"
+    "typescript": "^7.0.2",
+    "preact": "^10.6.5"
   },
   "devDependencies": {
     "wrangler": "^4.151.0"
