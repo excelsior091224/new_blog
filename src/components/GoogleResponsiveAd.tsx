@@ -1,14 +1,26 @@
 // Google Adsenseのレスポンシブ広告枠を表示するPreactコンポーネント。
-import { Adsense } from '@ctrl/react-adsense';
+import { useEffect } from "preact/hooks";
+
+declare global {
+    interface Window {
+        adsbygoogle?: Record<string, unknown>[];
+    }
+}
 
 const DisplayAd = () => {
+    useEffect(() => {
+        window.adsbygoogle = window.adsbygoogle || [];
+        window.adsbygoogle.push({});
+    }, []);
+
     return (
-        <Adsense
-            client="ca-pub-9621814408753320"
-            slot="8896961597"
-            style={{ display: 'block' }}
-            format="auto"
-            responsive="true"
+        <ins
+            className="adsbygoogle"
+            style={{ display: "block" }}
+            data-ad-client="ca-pub-9621814408753320"
+            data-ad-slot="8896961597"
+            data-ad-format="auto"
+            data-full-width-responsive="true"
         />
     );
 };

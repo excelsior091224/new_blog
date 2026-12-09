@@ -14,41 +14,40 @@
     "workers:build": "npm run build && wrangler deploy"
   },
   "dependencies": {
-    "@astrojs/check": "^0.9.10",
-    "@astrojs/cloudflare": "14.3.4",
-    "@astrojs/mdx": "8.0.3",
-    "@astrojs/partytown": "^2.1.8",
-    "@astrojs/preact": "^6.0.6",
-    "@astrojs/react": "7.0.1",
-    "@astrojs/rss": "^4.0.19",
-    "@astrojs/sitemap": "^3.7.4",
-    "@astrojs/vue": "7.0.3",
-    "@ctrl/react-adsense": "^2.1.0",
-    "@types/react": "^19.3.0",
+    "@astrojs/check": "^0.9.12",
+    "@astrojs/cloudflare": "14.4.10",
+    "@astrojs/mdx": "8.1.6",
+    "@astrojs/partytown": "^2.1.9",
+    "@astrojs/preact": "^6.1.6",
+    "@astrojs/react": "7.1.9",
+    "@astrojs/rss": "^4.0.20",
+    "@astrojs/sitemap": "^3.7.7",
+    "@astrojs/vue": "7.1.6",
+    "@types/react": "^19.3.3",
     "@types/react-dom": "^19.3.0",
-    "astro": "7.3.8",
+    "astro": "7.4.14",
     "astro-robots-txt": "^1.0.0",
-    "axios": "^1.20.0",
+    "axios": "^1.22.0",
     "cheerio": "^1.2.0",
     "highlight.js": "^11.12.0",
-    "html-react-parser": "^6.1.8",
+    "html-react-parser": "^6.1.11",
     "lazysizes": "^5.3.2",
     "microcms-js-sdk": "^3.6.0",
     "microcms-rich-editor-handler": "^1.1.0",
     "microcms-richedit-processer": "^1.2.0",
     "node-check-update": "^0.0.0",
-    "node-html-parser": "^9.0.4",
+    "node-html-parser": "^9.0.17",
     "node-ts-cache": "^4.4.0",
     "node-ts-cache-storage-memory": "^4.4.0",
     "npm-check-updates": "^23.1.1",
-    "preact": "^10.6.5",
-    "rollup": "^4.64.7",
+    "preact": "^11.3.0",
+    "rollup": "^4.70.1",
     "swr": "^2.5.1"
   },
   "overrides": {
     "typescript": "^7.0.2"
   },
   "devDependencies": {
-    "wrangler": "^4.151.0"
+    "wrangler": "^4.172.1"
   }
 }
